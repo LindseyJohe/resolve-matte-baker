@@ -1,6 +1,6 @@
 # Resolve Matte Baker
 
-[中文使用说明](README.zh-CN.md)
+[中文使用说明](README.zh-CN.md) · [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
 
 Two macOS scripts for turning masks and depth maps into reusable grayscale clips in DaVinci Resolve Studio. The scripts use Resolve's built-in tools and local FFmpeg. The prompts and logs are in Chinese.
 
@@ -41,3 +41,7 @@ For full-source depth maps, select clips in the Media Pool and run **DepthBatch*
 ## Offline tests
 
 Run `python3 -B -m unittest -v test_offline test_bake` on macOS with FFmpeg installed. Tests use synthetic ProRes clips, simulated Resolve objects and a temporary home for the installer. They do not launch Resolve or run its AI models.
+
+## License
+
+This project is source-available under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic, PBC and the other parties defined there. Other users may use, modify, distribute and sell the work subject to the license terms. Keep the license notice and preserve the exclusion when redistributing the work or derivatives. Section 2(c) covers independent users’ choice of tools.

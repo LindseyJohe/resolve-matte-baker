@@ -1,5 +1,7 @@
 # Resolve Matte Baker · 遮罩烘焙与深度图批处理
 
+[English](README.md) · [MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE)
+
 **离线验证版**。保留同目录的 `Install.command`、`BakeMatte.py` 和 `DepthBatch.py`。在访达双击 `Install.command`，重启 Resolve Studio。安装器把两个脚本复制到当前用户的脚本目录，不启动 Resolve。BakeMatte 会调用同目录的 DepthBatch 公共函数。若已安装旧版，同内容的文件会跳过，不同内容的同名文件会阻止安装。
 
 ## BakeMatte · 保留你在调色页调好的选区
@@ -48,3 +50,7 @@
 ## 复跑离线测试
 
 在本目录执行 `/usr/bin/python3 -B -m unittest -v test_offline test_bake`。测试在临时目录中用 FFmpeg 合成 ProRes 视频，用模拟对象代替 Resolve，用临时 HOME 验证安装。不会调用真实 Resolve API，不读取工程或私人素材。测试视频只用于验证文件和流程，不包含模型推理结果。
+
+## 许可证
+
+本项目按 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE) 公开源码。第 2 条明确排除 Anthropic, PBC 及该条定义的其他主体。其他用户可依照许可条款使用、修改、分发和商用。再分发本项目或衍生作品时须保留许可声明及排除条款。独立用户选择工具的规则见第 2(c) 条。
