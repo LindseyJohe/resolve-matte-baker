@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+logs/
+*.mov
+*.mp4
+*.mxf
+*.braw
+*.exr
+*.dpx
+*.drp
+*.dra/
+*.drt
+*.drx
+*.gallery/
+CacheClip/
+Resolve Depth/
